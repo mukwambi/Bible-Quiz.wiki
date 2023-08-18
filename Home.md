@@ -1,1 +1,1 @@
-Welcome to the Bible-Quiz wiki!
+# ## ### Welcome to the Bible-Quiz wiki!
